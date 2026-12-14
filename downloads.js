@@ -195,19 +195,19 @@ const files = [
     "fileSize": 42118965
   },
   {
-    "path": "mods/geckolib-forge-1.20.1-4.8.6.jar",
+    "path": "mods/geckolib-forge-1.20.1-4.8.4.jar",
     "hashes": {
-      "sha512": "48492c749e3ef4ed12ee4211430e51b67c4aa05ac022fe18b498686769b430b2de925966b6739d6f277fa8c25dc92028892e4e4259d90f1816ce1415cd37113e",
-      "sha1": "ca68c29d37e658d25e4281194b2b94d980268d89"
+      "sha1": "50e1407869ef0e909e3bdda9328b8bd7db03fdc0",
+      "sha512": "443a321a293e3cb92fbbc3c97a38b179a45d1db703cd7bdb123270a9e04e7b7d67d5b06cd8e77a6d4d9139e033e901b9660cccf53ad5f9beaae6d06eae68febf"
     },
     "env": {
       "client": "required",
       "server": "required"
     },
     "downloads": [
-      "https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar"
+      "https://cdn.modrinth.com/data/8BmcQJ2H/versions/aC5KMoNg/geckolib-forge-1.20.1-4.8.4.jar"
     ],
-    "fileSize": 1045192
+    "fileSize": 1038209
   },
   {
     "path": "mods/curios-forge-5.14.1+1.20.1.jar",
