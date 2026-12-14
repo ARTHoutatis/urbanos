@@ -373,5 +373,50 @@ const files = [
       "https://cdn.modrinth.com/data/AiwNM9O0/versions/6R4xXztr/lrtactical-forge-1.20.1-0.4.4.jar"
     ],
     "fileSize": 6623446
+  },
+  {
+    "path": "mods/zombie_variants-forge-1.0.3-1.20.1.jar",
+    "hashes": {
+      "sha1": "ba64531b1397aeeee4db6a601e0672e334516016",
+      "sha512": "17e428763d66733ecac68c3640885740206309bf30157f5265135f490bfbcee631dbb364ed15b04b0f6afcdd4ad8c9b05dc9bb62d72fe39e052368d122aab129"
+    },
+    "env": {
+      "client": "required",
+      "server": "required"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/b9aFBeGb/versions/M2jCbl80/zombie_variants-forge-1.0.3-1.20.1.jar"
+    ],
+    "fileSize": 585595
+  },
+  {
+    "path": "mods/AmbientSounds_FORGE_v6.3.12_mc1.20.1.jar",
+    "hashes": {
+      "sha512": "d04fe99f9e159dc03be3940b7e41a8e71f123ae8f45ae1c885015cf36b28cd7b35f5e43aa498b3eccdb1ebf2def9dd263cee32c285b9bc33a949c86bd64c31c4",
+      "sha1": "1df48ac0981bac8c9abf7252262660a5212ea2e5"
+    },
+    "env": {
+      "client": "required",
+      "server": "unsupported"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/fM515JnW/versions/EzjT7FgT/AmbientSounds_FORGE_v6.3.12_mc1.20.1.jar"
+    ],
+    "fileSize": 53433581
+  },
+  {
+    "path": "mods/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+    "hashes": {
+      "sha1": "1df289c0ac3ffb4b924eb73dc3d673af961479a8",
+      "sha512": "92581a7ffb9cda8a2080c7da1bdf35cb650c3061082bf6cc43b952004e0a669dd8efd8cb3d6de3444b1466a19a4f8f8704923db33d75939010c77b58012ca6ac"
+    },
+    "env": {
+      "client": "required",
+      "server": "unsupported"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/OsZiaDHq/versions/HGkNDl47/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar"
+    ],
+    "fileSize": 1144767
   }
 ];
