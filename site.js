@@ -13,3 +13,11 @@ function render(key){
 }
 document.querySelectorAll('[data-key]').forEach(b=>b.addEventListener('click',()=>render(b.dataset.key)));
 render('mod');
+
+const copyIp=document.getElementById('copier');
+copyIp.addEventListener('click',async()=>{
+ const code=document.getElementById('adresse');
+ try { await navigator.clipboard.writeText(code.textContent);copyIp.textContent='Adresse copiée'; }
+ catch { const r=document.createRange();r.selectNodeContents(code);const s=window.getSelection();s.removeAllRanges();s.addRange(r);copyIp.textContent='Sélectionnée • Ctrl+C'; }
+ setTimeout(()=>copyIp.textContent='Copier l’adresse',2600);
+});

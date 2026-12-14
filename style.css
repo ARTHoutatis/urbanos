@@ -37,3 +37,5 @@ footer .wrap{padding:24px 0;font-size:.95rem;color:var(--muted);justify-content:
 .intro{padding:10px 0 12px}.intro p{width:100%;max-width:410px;font-size:1.13rem}h1{font-size:clamp(4.5rem,18vw,7.2rem)}.spec{font-size:.91rem;gap:10px}.spec li{gap:5px}.spec li+li{border:0;margin:0;padding:0}.intro .btn{margin:25px 0}.choices{grid-template-columns:1fr 1fr}.choices button{padding:17px 4px;gap:7px}.choices img,.choices button svg{width:21px;height:21px}.panel{grid-template-columns:1fr;padding:21px;gap:28px}.btn{padding:0 18px;font-size:1.12rem}.install,.faq{padding:40px 0}.eyebrow{font-size:.9rem}.lead,.panel,.notice p,.faq p{font-size:1.04rem}footer .wrap{flex-direction:column;text-align:center}.get .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+
+.ipline{display:flex;align-items:center;gap:14px 24px;flex-wrap:wrap;margin:15px 0 18px}.ipline code{font:600 clamp(.92rem,2.4vw,1.3rem) monospace;color:var(--amber);overflow-wrap:anywhere;user-select:all}.ipline .btn{min-height:42px;padding:0 18px;border:0;cursor:pointer;font-size:1.04rem}#acces{scroll-margin:100px}
