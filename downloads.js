@@ -418,5 +418,35 @@ const files = [
       "https://cdn.modrinth.com/data/OsZiaDHq/versions/HGkNDl47/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar"
     ],
     "fileSize": 1144767
+  },
+  {
+    "path": "mods/walkers-5.8.13.jar",
+    "hashes": {
+      "sha1": "52d1dd92eb147969ce29bcb1a8a773d58df5895f",
+      "sha512": "62aa7034bcbad0a801f0ad641ed64bcdb658623731abc0c99610d2b09e9496e8704983d572797ad6ebb63eb4bffd97f3cf9fd6f746b4ceed16f74d690fd37bad"
+    },
+    "env": {
+      "client": "required",
+      "server": "required"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/Sr1HeD8z/versions/xaf1XAz2/walkers-5.8.13.jar"
+    ],
+    "fileSize": 1143504
+  },
+  {
+    "path": "mods/craftedcore-5.8.3.jar",
+    "hashes": {
+      "sha1": "9306b0947834e52b3027bba65aa8e28ec5aea78a",
+      "sha512": "f92c02ff96ff06b71f5c2e1073106256386d8be431328b356c0d7847a8a212538917dc5d6664bd3f282d19fbcd14995d4f29c226d973bb223c7e46e57241edf1"
+    },
+    "env": {
+      "client": "required",
+      "server": "required"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/Dg7PHdkJ/versions/XFTo3QT5/craftedcore-5.8.3.jar"
+    ],
+    "fileSize": 775772
   }
 ];
